@@ -11,7 +11,7 @@ All arguments that are surrounded by **`[ ]`** are **optional** and are not requ
 
 `/PM SetLobby` - Sets the lobby location for the all parkour maps.<br>
 `/PM CreateParkour <Name>` - Used to create parkour map with the given name, keep in mind that name has to be **unique**.<br>
-`/PM SetDisplayName <Name>` - Sets display name for the currently edited map that will be used in messages instead of the default one.<br>
+`/PM SetDisplayName <Name>` - Sets display name for the currently edited map that will be used in messages.<br>
 `/PM SetStart` - Sets the starting point for the map you are currently editing on the same spot where you are standing.<br>
 `/PM SetFinish <Type>` - Sets finish point for the map you are currently editing based on the type you put.<br>
 `/PM SetFinishTeleprt` - Sets location where player will be teleported after finishing currently edited map.<br>
