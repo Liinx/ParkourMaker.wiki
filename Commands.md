@@ -11,6 +11,27 @@ All arguments that are surrounded by **`[ ]`** are **optional** and are not requ
 
 `/PM SetLobby` - Sets the lobby location for the all parkour maps.<br>
 `/PM CreateParkour <Name>` - Used to create parkour map with the given name, keep in mind that name has to be **unique**.<br>
+`/PM SetDisplayName <Name>` - Sets display name for the currently edited map that will be used in messages instead of the default one.<br>
 `/PM SetStart` - Sets the starting point for the map you are currently editing on the same spot where you are standing.<br>
 `/PM SetFinish <Type>` - Sets finish point for the map you are currently editing based on the type you put.<br>
-`/PR AddCheckpoint <Type> <Position> [Name]` - Adds the checkpoint for the map you are currently editing on the given position.<br>
+`/PM SetFinishTeleprt` - Sets location where player will be teleported after finishing currently edited map.<br>
+`/PM AddCheckpoint <Type> <Position> [Name]` - Adds the checkpoint for the currently edited map on the given position.<br>
+`/PM AddFallzone <Name>` - Adds the fall zone for the currently edited map.<br>
+`/PM AddReward <Command>` - Adds reward for the currently edited map in a form of a command.<br>
+`/PM SetRewardType <Type>` - Sets rewarding type for the currently edited map.<br>
+`/PM SetCooldown <Type> <Amount>` - Sets cooldown for ether joining or receiving rewards for the currently edited map.<br>
+`/PM SetStartMessage <Message>` - Sets tittle message that will be displayed at the start of the currently edited map.<br>
+`/PM SetFinishMessage <Message>` - Sets tittle message that will be displayed at the finish of the currently edited map.<br>
+`/PM AddSignText <Line> <Text>` - Sets certain line for parkour join sign for the currently edited map.<br>
+`/PM EditMap [Name]` - Enters the specified map editor mode or exit if already in one.<br>
+`/PM Toggle <Name>` - Disabled or enabled map for player to be able to play it.<br>
+`/PM Reload` - Reloads the plugin config, messages and map files.<br>
+
+**User Commands:**
+
+`/PM Lobby` - Teleport a player to the lobby location.<br>
+`/PM List` - Displays all parkour maps.<br>
+`/PM Join <Name>` - Joins a named parkour map if its enabled.<br>
+`/PM Checkpoint` - Teleports player to the latest checkpoint if hes in the map<br>
+`/PM Help` - Displays help page with all the commands.<br>
+
