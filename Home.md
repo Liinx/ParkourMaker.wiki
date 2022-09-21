@@ -5,7 +5,7 @@ Welcome to the Parkour Maker wiki. Here you can find every information that you 
 ### The Basics
 
 First thing would be to install the plugin, more about that can be found on [**Installation**](https://github.com/Liinx/ParkourMaker/wiki/Installation) page.<br>
-To learn about different commands and how they work you can check **Commands** page.<br>
+To learn about different commands and how they work you can check [**Commands**](https://github.com/Liinx/ParkourMaker/wiki/Commands) page.<br>
 As for the guide on how to setup your first parkour map you can check **Creating Parkour Maps** page.
 
 ### Asking For Help
