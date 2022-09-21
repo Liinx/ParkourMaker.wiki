@@ -10,9 +10,8 @@ As for the guide on how to setup your first parkour map you can check **Creating
 
 ### Asking For Help
 
-If you would like support with setting up the plugin or have a question about the specific features, makes sure to read the wiki as the answer you are looking for is likely to be there. If you still cant find the answer to your question you can join my discord server and ask for help there, I will answer whenever I can.<br>
+If you would like support with setting up the plugin or have a question about the specific features, makes sure to read the wiki as the answer you are looking for is likely to be there. If you still cant find the answer to your question you can join my [**Discord Server**](https://discord.gg/dmhJsrJ) and ask for help there, I will answer whenever I can.<br>
 
-[**Discord Link**](https://discord.gg/dmhJsrJ)
 
 ### Reporting a Bug
 
