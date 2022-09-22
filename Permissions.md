@@ -1,43 +1,31 @@
 ## List of all Permissions
 
-| **Permission**                          | **Description**                     |
-|-----------------------------------------|-------------------------------------|
-| **parkour-maker.command.addcheckpoint** | Aceess to add checkpoint command    |
-| **parkour-maker.command.addcheckpoint** | Aceess to add checkpoint command    |
-| **parkour-maker.command.addcheckpoint** | Aceess to add checkpoint command    |
-| **parkour-maker.command.addcheckpoint** | Aceess to add checkpoint command    |
-| **parkour-maker.command.addcheckpoint** | Aceess to add checkpoint command    |
-| **parkour-maker.command.addcheckpoint** | Aceess to add checkpoint command    |
-| **parkour-maker.command.addcheckpoint** | Aceess to add checkpoint command    |
-| **parkour-maker.command.addcheckpoint** | Aceess to add checkpoint command    |
-| **parkour-maker.command.addcheckpoint** | Aceess to add checkpoint command    |
-| **parkour-maker.command.addcheckpoint** | Aceess to add checkpoint command    |
-| **parkour-maker.command.addcheckpoint** | Aceess to add checkpoint command    |
-| **parkour-maker.command.addcheckpoint** | Aceess to add checkpoint command    |
-| **parkour-maker.command.addcheckpoint** | Aceess to add checkpoint command    |
-| **parkour-maker.command.addcheckpoint** | Aceess to add checkpoint command    |
-| **parkour-maker.command.addcheckpoint** | Aceess to add checkpoint command    |
-| **parkour-maker.command.addcheckpoint** | Aceess to add checkpoint command    |
-| **parkour-maker.command.addcheckpoint** | Aceess to add checkpoint command    |
-      parkour-maker.command.addfallzone: true
-      parkour-maker.command.addreward: true
-      parkour-maker.command.addsigntext: true
-      parkour-maker.command.checkpoint: true
-      parkour-maker.command.createparkour: true
-      parkour-maker.command.editmap: true
-      parkour-maker.command.help: true
-      parkour-maker.command.join: true
-      parkour-maker.command.list: true
-      parkour-maker.command.lobby: true
-      parkour-maker.command.reload: true
-      parkour-maker.command.setcooldown: true
-      parkour-maker.command.setdisplayname: true
-      parkour-maker.command.setfinish: true
-      parkour-maker.command.setfinishmessage: true
-      parkour-maker.command.setfinishteleport: true
-      parkour-maker.command.setlobby: true
-      parkour-maker.command.setrewardtype: true
-      parkour-maker.command.setstartmessage: true
-      parkour-maker.command.setstart: true
-      parkour-maker.command.toggle: true
-      parkour-maker.command.list.seedisabled: true
+| **Permission**                              | **Description**                          |
+|---------------------------------------------|------------------------------------------|
+| **parkour-maker.command.setlobby**          | Access to set lobby command              |
+| **parkour-maker.command.createparkour**     | Access to create parkour command         |
+| **parkour-maker.command.setdisplayname**    | Access to set display name command       |
+| **parkour-maker.command.setstart**          | Access to set start command              |
+| **parkour-maker.command.setfinish**         | Access to set finish command             |
+| **parkour-maker.command.setfinishteleport** | Access to set finish teleport command    |
+| **parkour-maker.command.addcheckpoint**     | Access to add checkpoint command         |
+| **parkour-maker.command.addfallzone**       | Access to add fall zone command          |
+| **parkour-maker.command.addreward**         | Access to add reward command             |
+| **parkour-maker.command.setrewardtype**     | Access to set reward type command        |
+| **parkour-maker.command.setstartmessage**   | Access to set start message command      |
+| **parkour-maker.command.setfinishmessage**  | Access to set finish message command     |
+| **parkour-maker.command.addsigntext**       | Access to add sign text command          |
+| **parkour-maker.command.setcooldown**       | Access to set cooldown command           |
+| **parkour-maker.command.editmap**           | Access to edit map command               |
+| **parkour-maker.command.toggle**            | Access to toggle command                 |
+| **parkour-maker.command.reload**            | Access to reload command                 |
+| **parkour-maker.command.lobby**             | Access to lobby command                  |
+| **parkour-maker.command.list**              | Access to list command                   |
+| **parkour-maker.command.list.seedisabled**  | Access to seeing disabled maps           |
+| **parkour-maker.command.join**              | Access to join command                   |
+| **parkour-maker.command.checkpoint**        | Access to checkpoint command             |
+| **parkour-maker.command.help**              | Access to help command                   |
+
+
+      
+    
