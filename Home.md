@@ -1,3 +1,5 @@
+![alt text](https://i.gyazo.com/299e34e3b8d23856ffcbc28917fc4616.png "Banner")
+
 ## Welcome! 
 
 Welcome to the Parkour Maker wiki. Here you can find every information that you want to know about the plugin, from commands and permission to setting up parkour maps and so on.
