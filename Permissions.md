@@ -31,6 +31,7 @@
 ### Other Permissions
 | **Permission**                           | **Description**                                 |
 |------------------------------------------|-------------------------------------------------|
+| **parkour-maker.***                      | Full access to the plugin                       |
 | **parkour-maker.sign.***                 | Access to all sign interactions.                |
 | **parkour-maker.sign.create**            | Ability to create join signs for parkour maps.  |
 | **parkour-maker.sign.use**               | Ability to use join signs to join parkour maps. |
