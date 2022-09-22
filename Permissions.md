@@ -5,6 +5,20 @@
 | **parkour-maker.command.addcheckpoint** | Aceess to add checkpoint command    |
 | **parkour-maker.command.addcheckpoint** | Aceess to add checkpoint command    |
 | **parkour-maker.command.addcheckpoint** | Aceess to add checkpoint command    |
+| **parkour-maker.command.addcheckpoint** | Aceess to add checkpoint command    |
+| **parkour-maker.command.addcheckpoint** | Aceess to add checkpoint command    |
+| **parkour-maker.command.addcheckpoint** | Aceess to add checkpoint command    |
+| **parkour-maker.command.addcheckpoint** | Aceess to add checkpoint command    |
+| **parkour-maker.command.addcheckpoint** | Aceess to add checkpoint command    |
+| **parkour-maker.command.addcheckpoint** | Aceess to add checkpoint command    |
+| **parkour-maker.command.addcheckpoint** | Aceess to add checkpoint command    |
+| **parkour-maker.command.addcheckpoint** | Aceess to add checkpoint command    |
+| **parkour-maker.command.addcheckpoint** | Aceess to add checkpoint command    |
+| **parkour-maker.command.addcheckpoint** | Aceess to add checkpoint command    |
+| **parkour-maker.command.addcheckpoint** | Aceess to add checkpoint command    |
+| **parkour-maker.command.addcheckpoint** | Aceess to add checkpoint command    |
+| **parkour-maker.command.addcheckpoint** | Aceess to add checkpoint command    |
+| **parkour-maker.command.addcheckpoint** | Aceess to add checkpoint command    |
       parkour-maker.command.addfallzone: true
       parkour-maker.command.addreward: true
       parkour-maker.command.addsigntext: true
