@@ -1,4 +1,4 @@
-# List of all Permissions
+## List of all Permissions
 
 ### Command Permissions:
 | **Permission**                              | **Description**                          |
@@ -27,6 +27,8 @@
 | **parkour-maker.command.join**              | Access to join command.                  |
 | **parkour-maker.command.checkpoint**        | Access to checkpoint command.            |
 | **parkour-maker.command.help**              | Access to help command.                  |
+
+### Other Permissions
 
 
       
