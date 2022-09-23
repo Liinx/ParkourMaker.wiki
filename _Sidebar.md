@@ -6,6 +6,8 @@
   * [Enabling or Disabling Parkour Map](https://github.com/Liinx/ParkourMaker/wiki/Creating-Parkour-Maps#enabling-or-disabling-parkour-map)
   * [Optional Features](https://github.com/Liinx/ParkourMaker/wiki/Creating-Parkour-Maps#optional-features)
 * [**Commands**](https://github.com/Liinx/ParkourMaker/wiki/Commands)
+  * [Admin](https://github.com/Liinx/ParkourMaker/wiki/Commands#admin-commands)
+  * [User](https://github.com/Liinx/ParkourMaker/wiki/Commands#user-commands)
 * [**Permissions**](https://github.com/Liinx/ParkourMaker/wiki/Permissions)
   * [Commands](https://github.com/Liinx/ParkourMaker/wiki/Permissions#command-permissions)
   * [Other](https://github.com/Liinx/ParkourMaker/wiki/Permissions#other-permissions)
