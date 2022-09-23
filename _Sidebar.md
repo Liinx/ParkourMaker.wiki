@@ -1,5 +1,5 @@
 # Contents
-* [**Welcome**](https://github.com/Liinx/ParkourMaker/wiki)
+* [**Main Page**](https://github.com/Liinx/ParkourMaker/wiki)
 * [**Installation**](https://github.com/Liinx/ParkourMaker/wiki/Installation)
 * [**Creating Parkour Maps**](https://github.com/Liinx/ParkourMaker/wiki/Creating-Parkour-Maps)
   * [Essential Information](https://github.com/Liinx/ParkourMaker/wiki/Creating-Parkour-Maps#essential-information)
