@@ -1,4 +1,4 @@
-## Locale placeholders
+## Locale Placeholders
 This placeholders are only meant to be used inside the Parkour Maker config files, and may or may not work in other plugins.
 
 * `%player-name%` - Players name.
@@ -19,7 +19,7 @@ This placeholders are only meant to be used inside the Parkour Maker config file
 * `%map-display-name%` - Used only for set map display name command.
 * `%nl%` - Line separator.
 
-## Placeholder API supported placeholders
+## Placeholder API Supported Placeholders
 This placeholder will work with other plugins as well as within the config files of Parkour Maker.
 
 *  `%parkour_maker_player_name%` - Players name.
@@ -33,7 +33,7 @@ This placeholder will work with other plugins as well as within the config files
 *  `%parkour_maker_map_join_cooldown%` - Parkour map join cooldown.
 *  `%parkour_maker_map_reward_cooldown%` - Parkour map reward cooldown.
 
-## MVdWPlaceholderAPI supported placeholders
+## MVdWPlaceholderAPI Supported Placeholders
 This placeholder will work trough PAPI allowing you same functionality with MVdWPlaceholderAPI as well.
 
 *  `{placeholderapi_parkour_maker_player_name}` - Players name.
