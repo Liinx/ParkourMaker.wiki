@@ -5,7 +5,6 @@ All arguments that are surrounded by **`< >`** are **required** and cannot be sk
 All arguments that are surrounded by **`[ ]`** are **optional** and are not required for command to work.<br>
 
 ### List of all the available commands
-<br>
 
 #### **Setup Commands:**
 
