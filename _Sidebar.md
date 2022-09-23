@@ -18,3 +18,6 @@
 * [**Configuration Files**](https://github.com/Liinx/ParkourMaker/wiki/Configuration-Files)
   * [Config](https://github.com/Liinx/ParkourMaker/blob/main/src/main/resources/config.yml)
   * [Messages](https://github.com/Liinx/ParkourMaker/blob/main/src/main/resources/messages.yml)
+
+#### Check out other plugins
+* [**Time Tokens**](https://www.spigotmc.org/resources/75441/)
