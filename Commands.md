@@ -1,12 +1,13 @@
 ## Commands
 
 Before going over all of the available commands heres a few rules to keep in mind that should make things easier to understand.<br>
+All commands start with `PM` prefix but can also be replaced by `ParkourMaker, Parkour` aliases, prefix and commands are not case sensitive.<br>
 All arguments that are surrounded by **`< >`** are **required** and cannot be skipped.<br>
 All arguments that are surrounded by **`[ ]`** are **optional** and are not required for command to work.<br>
 
 ### List of all the available commands
 
-#### **Setup Commands:**
+#### **Admin Commands:**
 
 `/PM SetLobby` - Sets the lobby location for the all parkour maps.<br>
 `/PM CreateParkour <Name>` - Used to create parkour map with the given name, keep in mind that name has to be **unique**.<br>
