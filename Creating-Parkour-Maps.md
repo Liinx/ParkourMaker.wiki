@@ -28,7 +28,7 @@ When a player reaches finish point they are teleported to the lobby, if you wish
 ### Adding Checkpoints
 Checkpoints are used as a point where player will be teleported to if they fall into the fall zone area having previously reached that checkpoint. The way to add checkpoint is by using `AddCheckpoint <Type> <Position> [Name]` command, yes same as the finish point checkpoints can be single or multi type the only difference being that if you are using multi type you still need to stand on the block you wish player to be teleported to after falling into the fall zone while selection area is used to detect if the player has reached certain checkpoint. The position is used to tell the order of checkpoints it goes from 1 and up, 0 is reserved for starting point. For example if player reaches checkpoint with position 1 he will no longer be teleported to the starting point but to the checkpoint with the position number 1, if he then reaches checkpoint 2 he will be teleported to checkpoint 2 if he falls into the fall zone and so on. The name is optional and is purely cosmetic, checkpoint position will be used instead if name is not specified in messages, keep in mind that checkpoint names can have spaces.
 
-### Adding Fall zones
+### Adding Fall Zones
 Fall zones are areas(usually beloved the platform) that are there to catch players that fall of the platform and put the back on the right track. To add fall zone you will first need to make a world edit selection and then use `AddFallzone <Name>` command. Names can have spaces and are used to tell different fall zones apart.
  
 
