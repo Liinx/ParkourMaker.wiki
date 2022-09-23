@@ -7,7 +7,7 @@ All arguments that are surrounded by **`[ ]`** are **optional** and are not requ
 ### List of all the available commands
 <br>
 
-**Setup Commands:**
+#### **Setup Commands:**
 
 `/PM SetLobby` - Sets the lobby location for the all parkour maps.<br>
 `/PM CreateParkour <Name>` - Used to create parkour map with the given name, keep in mind that name has to be **unique**.<br>
@@ -27,7 +27,7 @@ All arguments that are surrounded by **`[ ]`** are **optional** and are not requ
 `/PM Toggle <Name>` - Disabled or enabled map for player to be able to play it.<br>
 `/PM Reload` - Reloads the plugin config, messages and map files.<br>
 
-**User Commands:**
+#### **User Commands:**
 
 `/PM Lobby` - Teleport a player to the lobby location.<br>
 `/PM List` - Displays all parkour maps.<br>
