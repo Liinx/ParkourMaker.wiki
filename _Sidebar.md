@@ -15,6 +15,7 @@
   * [Locale](https://github.com/Liinx/ParkourMaker/wiki/Placeholders#locale-placeholders)
   * [Placeholder API](https://github.com/Liinx/ParkourMaker/wiki/Placeholders#placeholder-api-supported-placeholders)
   * [MVdWPlaceholderAPI](https://github.com/Liinx/ParkourMaker/wiki/Placeholders#mvdwplaceholderapi-supported-placeholders)
+* [**Color Scheme**](https://github.com/Liinx/ParkourMaker/wiki/Color-Scheme)
 * [**Configuration Files**](https://github.com/Liinx/ParkourMaker/wiki/Configuration-Files)
   * [Config](https://github.com/Liinx/ParkourMaker/blob/main/src/main/resources/config.yml)
   * [Messages](https://github.com/Liinx/ParkourMaker/blob/main/src/main/resources/messages.yml)
