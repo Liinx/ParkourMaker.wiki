@@ -35,13 +35,19 @@ Fall zones are areas(usually beloved the platform) that are there to catch playe
 You can add rewards in a form of a command that will be executed on the player once they finish a parkour map using `AddReward <Command>` command, commands do not need to have `/` and of course can contain spaces. Number of rewards that you want to add is up to you, they will all be rewarded by default since default rewarding type is set to `ALL`, but you can also change that by using `SetRewardType <Type>` command and setting type to `RANDOM` this will reward only 1 reward from all rewards at random.
 
 ### Join and Reward Cooldowns
-If you want to limit players to how many often they can play a certain map you can do that by adding the join cooldown using `SetCooldown <Type> <Amount>` command, where type should be set to `JOIN` and amount should be set in seconds. Now players will be able to join this parkour map every X amount of seconds that you specified. You can also limit how often they can get rewards from certain maps by using the same command and setting type to `REWARD` which will now reward players only if they don't have reward cooldown on that parkour map upon completion.
+If you want to limit players to how often they can play a certain map you can do that by adding the join cooldown using `SetCooldown <Type> <Amount>` command, where type should be set to `JOIN` and amount should be set in seconds. Now players will be able to join this parkour map every X amount of seconds that you specified. You can also limit how often they can get rewards from certain maps by using the same command and setting type to `REWARD` which will now reward players only if they don't have reward cooldown on that parkour map upon completion.
+
+### Setting Attempts(Lives)
+Attempts are like lives in a video game a player can fall in a fall zone certain amount of times before its game over and he is teleported to the lobby. To set amount of attempts a player has you need to use `SetAttempts <Amount>` command, where amount would be the amount of lives they have.
 
 ### Tittle Messages
 You can set tittle messages to be displayed at the start of a parkour map and when they finish parkour map as well. To set start tittle message use `SetStartMessage <Message>` command, message can have spaces and supports color and hex codes(1.16 and up). To set finish tittle message use `SetFinishMessage <Message>` command, same rules are applied as for the start tittle command.
 
 ### Making Join Signs
 To make a join sign you will first need to set some text for the parkour map by using `AddSignText <Line> <Text>` command, lines can be from 1 to 4 which will represent the sign line and the text can also contain spaces and supports color codes and hex codes(1.16 and up). You can also use some placeholder like the one for parkour name, after you finished setting all four lines or less depending on your choice you can place a sign somewhere in the world and type the following in the second line `[SetJoinSign]`(not case sensitive), this will transform the sign into a join sign and you will be able to join parkour maps by clicking on it. If you wish to break the sign you need to make sure to first have permission to do it and then hold shift click while breaking the sign.
+
+### Leaderboard Better Looking Setup
+abc
 
  
 
