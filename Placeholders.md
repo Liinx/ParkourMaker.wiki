@@ -36,9 +36,9 @@ This placeholder will work with other plugins as well as within the config files
 *  `%parkourmaker_best-time_<map-name>.<player-name>%` - Best time for specified player for specified map.
 *  `%parkourmaker_leaderboard_<map-name>.<position>%` - Player on the current position for specified map.
 
-`<map-name>` should be replaced by the default map name for the map you want to parse from.
-`<position>` should be replaced with the number depending on which position you want to show.
-`player-name` should be replaced with a player name for who you wish to display best time.
+`<map-name>` should be replaced by the default map name for the map you want to parse from.<br>
+`<position>` should be replaced with the number depending on which position you want to show.<br>
+`player-name` should be replaced with a player name for who you wish to display best time.<br>
 
 ## MVdWPlaceholderAPI Supported Placeholders
 This placeholder will work trough PAPI allowing you same functionality with MVdWPlaceholderAPI as well.
