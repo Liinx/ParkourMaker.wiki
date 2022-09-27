@@ -22,6 +22,7 @@ All arguments that are surrounded by **`[ ]`** are **optional** and are not requ
 `/PM SetCooldown <Type> <Amount>` - Sets cooldown for ether joining or receiving rewards for the currently edited map.<br>
 `/PM SetStartMessage <Message>` - Sets tittle message that will be displayed at the start of the currently edited map.<br>
 `/PM SetFinishMessage <Message>` - Sets tittle message that will be displayed at the finish of the currently edited map.<br>
+`/PM SetAttempts <Amount>` - Sets the amount of attempts a player has for the currently edited map.<br>
 `/PM AddSignText <Line> <Text>` - Sets certain line for parkour join sign for the currently edited map.<br>
 `/PM EditMap [Name]` - Enters the specified map editor mode or exit if already in one.<br>
 `/PM Toggle <Name>` - Disabled or enabled map for player to be able to play it.<br>
@@ -32,6 +33,7 @@ All arguments that are surrounded by **`[ ]`** are **optional** and are not requ
 `/PM Lobby` - Teleport a player to the lobby location.<br>
 `/PM List` - Displays all parkour maps.<br>
 `/PM Join <Name>` - Joins a named parkour map if its enabled.<br>
+`/PM Time <MapName/PlayerName> [PlayerName]` - Displays best time for maps or players.<br>
 `/PM Checkpoint` - Teleports player to the latest checkpoint if hes in the map<br>
 `/PM Help` - Displays help page with all the commands.<br>
 
