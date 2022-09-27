@@ -18,6 +18,7 @@
 | **parkour-maker.command.setfinishmessage**  | Ability to use set finish message command.  |
 | **parkour-maker.command.addsigntext**       | Ability to use add sign text command.       |
 | **parkour-maker.command.setcooldown**       | Ability to use set cooldown command.        |
+| **parkour-maker.command.setattempts**       | Ability to use set attempts command.        |
 | **parkour-maker.command.editmap**           | Ability to use edit map command.            |
 | **parkour-maker.command.toggle**            | Ability to use toggle command.              |
 | **parkour-maker.command.reload**            | Ability to use reload command.              |
@@ -25,6 +26,7 @@
 | **parkour-maker.command.list**              | Ability to use list command.                |
 | **parkour-maker.command.list.seedisabled**  | Ability to see disabled maps.               |
 | **parkour-maker.command.join**              | Ability to use join command.                |
+| **parkour-maker.command.time**              | Ability to use time command.                |
 | **parkour-maker.command.checkpoint**        | Ability to use checkpoint command.          |
 | **parkour-maker.command.help**              | Ability to use help command.                |
 
