@@ -38,7 +38,7 @@ You can add rewards in a form of a command that will be executed on the player o
 If you want to limit players to how often they can play a certain map you can do that by adding the join cooldown using `SetCooldown <Type> <Amount>` command, where type should be set to `JOIN` and amount should be set in seconds. Now players will be able to join this parkour map every X amount of seconds that you specified. You can also limit how often they can get rewards from certain maps by using the same command and setting type to `REWARD` which will now reward players only if they don't have reward cooldown on that parkour map upon completion. To remove the cooldown simply set the it to 0.
 
 ### Setting Attempts(Lives)
-Attempts are like lives in a video game a player can fall in a fall zone certain amount of times before its game over and he is teleported to the lobby. To set amount of attempts a player has you need to use `SetAttempts <Amount>` command, where amount would be the amount of lives they have.
+Attempts are like lives in a video game a player can fall in a fall zone certain amount of times before its game over and he is teleported to the lobby. To set amount of attempts a player has you need to use `SetAttempts <Amount>` command, where amount would be the amount of lives they have, set to 0 if you wish for players to have unlimited attempts.
 
 ### Tittle Messages
 You can set tittle messages to be displayed at the start of a parkour map and when they finish parkour map as well. To set start tittle message use `SetStartMessage <Message>` command, message can have spaces and supports color and hex codes(1.16 and up). To set finish tittle message use `SetFinishMessage <Message>` command, same rules are applied as for the start tittle command.
