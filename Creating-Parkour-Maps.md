@@ -18,7 +18,7 @@ Those are all of the essential things you need to set in order to make a parkour
 
 ## Enabling or Disabling Parkour Map
 
-By default when created a parkour map is disabled, to enable it you will need to use `Toggle <Name>`(Toggle command required default map name) if map is disabled it will be enabled and if its enabled it will be disabled simple. Map cannot be enabled if the essential features mentioned above are not set.
+By default when created a parkour map is disabled, to enable it you will need to use `Toggle <Name>`(Toggle command required default map name) if map is disabled it will be enabled and if its enabled it will be disabled simple. Map cannot be enabled if the essential features mentioned above are not set. Also worth mentioning is that if you disable a map while there are players in it they will all be teleported to the lobby.
 
 ## Optional Features
 
@@ -41,7 +41,10 @@ If you want to limit players to how often they can play a certain map you can do
 Attempts are like lives in a video game a player can fall in a fall zone certain amount of times before its game over and he is teleported to the lobby. To set amount of attempts a player has you need to use `SetAttempts <Amount>` command, where amount would be the amount of lives they have, set to 0 if you wish for players to have unlimited attempts.
 
 ### Tittle Messages
-You can set tittle messages to be displayed at the start of a parkour map and when they finish parkour map as well. To set start tittle message use `SetStartMessage <Message>` command, message can have spaces and supports color and hex codes(1.16 and up). To set finish tittle message use `SetFinishMessage <Message>` command, same rules are applied as for the start tittle command.
+You can set tittle messages to be displayed at the start of a parkour map and when they finish parkour map as well. To set start tittle message use `SetStartMessage [Message]` command, message can have spaces and supports color and hex codes(1.16 and up). To set finish tittle message use `SetFinishMessage [Message]` command, same rules are applied as for the start tittle command. If you wish to hide these messages you can set them as empty messages using the same commands and they wont be shown.
+
+### Deleting Features or Maps
+For deleting features of the parkour map there is a `Delete <Feature> [Identifier]` command, which can remove certain aspects of the map or the entire map that is currently being edited. Features that you can put in the feature field are `Checkpoints, Fallzones, Rewards, FinishTeleport and Map`, as for the identifier it depends on the feature. For checkpoints you will need to put position of the checkpoint to delete it, for fall zones you will need to put fall zone name to delete it, for reward you need to put reward id which you can check using `Info` command or in the map save file under `reward` section, for finish teleport you are not required to put any identifier and lastly for the map you will need to re enter map name of the map you are editing as a security measure. Once you do that you will be prompted with a message that asks you if you are sure that you want to delete the map if you are simply re enter the command and the parkour will be deleted.
 
 ### Making Join Signs
 To make a join sign you will first need to set some text for the parkour map by using `AddSignText <Line> <Text>` command, lines can be from 1 to 4 which will represent the sign line and the text can also contain spaces and supports color codes and hex codes(1.16 and up). You can also use some placeholder like the one for parkour name, after you finished setting all four lines or less depending on your choice you can place a sign somewhere in the world and type the following in the second line `[SetJoinSign]`(not case sensitive), this will transform the sign into a join sign and you will be able to join parkour maps by clicking on it. If you wish to break the sign you need to make sure to first have permission to do it and then hold shift click while breaking the sign.
