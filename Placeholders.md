@@ -34,7 +34,7 @@ This placeholder will work with other plugins as well as within the config files
 *  `%parkourmaker_finish_message%` - Parkour map finish message.
 *  `%parkourmaker_map_join_cooldown%` - Parkour map join cooldown.
 *  `%parkourmaker_map_reward_cooldown%` - Parkour map reward cooldown.
-*  `%parkourmaker_best-time_<map-name>.<player-name>%` - Best time for specified player for specified map.
+*  `%parkourmaker_best_time_<map-name>.<player-name>%` - Best time for specified player for specified map.
 *  `%parkourmaker_leaderboard_<map-name>.<position>%` - Player on the current position for specified map.
 
 `<map-name>` should be replaced by the default map name for the map you want to parse from.<br>
@@ -54,5 +54,5 @@ This placeholder will work trough PAPI allowing you same functionality with MVdW
 *  `{placeholderapi_parkourmaker_finish_message}` - Parkour map finish message.
 *  `{placeholderapi_parkourmaker_map_join_cooldown}` - Parkour map join cooldown.
 *  `{placeholderapi_parkourmaker_map_reward_cooldown}` - Parkour map reward cooldown.
-*  `{parkourmaker_best-time_<map-name>.<player-name>}` - Best time for specified player for specified map.
+*  `{parkourmaker_best_time_<map-name>.<player-name>}` - Best time for specified player for specified map.
 *  `{parkourmaker_leaderboard_<map-name>.<position>}` - Player on the current position for specified map.
