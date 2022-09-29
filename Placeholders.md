@@ -17,6 +17,7 @@ This placeholders are only meant to be used inside the Parkour Maker config file
 * `%command-alias%` - All command aliases.
 * `%amount%` - Relevant amount.
 * `%run-time%` - Relevant player time it took to complete a map.
+* `%identifier%` - Used in delete command for describing a feature.
 * `%map-display-name%` - Used only for set map display name command.
 * `%nl%` - Line separator.
 
